@@ -1,0 +1,3 @@
+[submodule "shopparent"]
+	path = shopparent
+	url = https://github.com/sufiyanmohd/shopparent.git
